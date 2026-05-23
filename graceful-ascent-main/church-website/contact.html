@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Gethsemane Church</title>
+  <meta name="description" content="Get in touch, send a prayer request, or plan your visit." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✦</span><span class="logo-text">Gethsemane<strong>Church</strong></span></a>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="giving.html">Giving</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-cta">Plan Your Visit</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Say Hello</span>
+        <h1>Get in <span class="gradient-text">Touch</span></h1>
+        <p>We'd love to hear from you — questions, prayer requests, or just to say hi.</p>
+      </div>
+    </section>
+
+    <!-- Contact info -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3">
+          <div class="card reveal tilt"><h3>📍 Address</h3><p>123 Faith Avenue<br/>Springfield, USA</p></div>
+          <div class="card reveal tilt"><h3>📞 Phone & Email</h3><p>(555) 123-4567<br/>hello@gracechurch.org</p></div>
+          <div class="card reveal tilt"><h3>🕒 Office Hours</h3><p>Mon–Fri · 9:00 AM – 5:00 PM</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms -->
+    <section class="section section-alt">
+      <div class="container two-col">
+        <!-- Contact form -->
+        <form class="card glass form reveal" action="php/contact-form.php" method="POST" data-validate>
+          <h2>Send a Message</h2>
+          <div><label for="c-name">Name</label><input id="c-name" type="text" name="name" required /></div>
+          <div><label for="c-email">Email</label><input id="c-email" type="email" name="email" required /></div>
+          <div><label for="c-subject">Subject</label><input id="c-subject" type="text" name="subject" /></div>
+          <div><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+          <!-- Honeypot anti-spam -->
+          <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" />
+          <button type="submit" class="btn btn-primary btn-glow">Send Message</button>
+        </form>
+
+        <!-- Prayer form -->
+        <form class="card glass form reveal" action="php/prayer-request.php" method="POST" data-validate>
+          <h2>Prayer Request</h2>
+          <div><label for="p-name">Name (optional)</label><input id="p-name" type="text" name="name" /></div>
+          <div><label for="p-email">Email (optional)</label><input id="p-email" type="email" name="email" /></div>
+          <div><label for="p-req">How can we pray?</label><textarea id="p-req" name="request" required></textarea></div>
+          <label style="display:flex;gap:.5rem;align-items:center;color:var(--muted);font-size:.85rem">
+            <input type="checkbox" name="private" /> Keep this request private
+          </label>
+          <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" />
+          <button type="submit" class="btn btn-primary btn-glow">Submit Prayer Request</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Find Us</span><h2>Visit Our Campus</h2></div>
+        <div class="map-placeholder reveal">[ Embed Google Map iframe here ]</div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt">
+      <div class="container" style="max-width:760px">
+        <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Common Questions</h2></div>
+        <div class="reveal">
+          <div class="faq-item"><div class="faq-q">What should I wear?</div><div class="faq-a">Come as you are — jeans, dresses, suits. You'll fit right in.</div></div>
+          <div class="faq-item"><div class="faq-q">What about my kids?</div><div class="faq-a">We have safe, fun programs for babies through 5th grade during every service.</div></div>
+          <div class="faq-item"><div class="faq-q">How long is the service?</div><div class="faq-a">Around 75 minutes — worship, message, response.</div></div>
+          <div class="faq-item"><div class="faq-q">Is there parking?</div><div class="faq-a">Yes — free on-site parking with greeters to guide you in.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">✦</span><span class="logo-text">Gethsemane<strong>Church</strong></span></div>
+        <p class="muted">A modern community of faith, hope and love.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">F</a><a href="#" aria-label="Instagram">I</a>
+          <a href="#" aria-label="YouTube">Y</a><a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="giving.html">Giving</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>CCCGGP, G42R+3XH,e<br/>Ojo, Lagos 102101, Lagos, Nigeria<br/>(555) 123-4567</p>
+      </div>
+    </div>
+    <div class="container copyright"><p>© 2026 GGP. All rights reserved.</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

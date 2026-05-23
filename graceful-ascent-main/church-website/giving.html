@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giving — Gethsemane Church</title>
+  <meta name="description" content="Partner with us through generous giving." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✦</span><span class="logo-text">Gethsemane<strong>Church</strong></span></a>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="giving.html" class="active">Giving</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-cta">Plan Your Visit</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Generosity</span>
+        <h1>Online <span class="gradient-text">Giving</span></h1>
+        <p>"Each of you should give what you have decided in your heart to give, for God loves a cheerful giver." — 2 Cor 9:7</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div class="reveal">
+          <span class="eyebrow">Why Give</span>
+          <h2>Fueling the mission</h2>
+          <p>Your gift makes worship gatherings, kids ministry, outreach and global missions possible. Thank you for sowing into lives changed.</p>
+          <p class="muted" style="margin-top:1rem">Grace Church is a registered 501(c)(3). All gifts are tax-deductible.</p>
+        </div>
+
+        <!-- Giving form (front-end only) -->
+        <form class="card glass form reveal" action="#" method="POST" data-validate>
+          <h3>Give Securely</h3>
+          <div>
+            <label>Amount</label>
+            <div class="amount-grid">
+              <button type="button" class="amount-btn" data-amount="25">$25</button>
+              <button type="button" class="amount-btn" data-amount="50">$50</button>
+              <button type="button" class="amount-btn active" data-amount="100">$100</button>
+              <button type="button" class="amount-btn" data-amount="250">$250</button>
+            </div>
+            <input type="number" id="customAmount" name="amount" placeholder="Other amount" value="100" required />
+          </div>
+          <div>
+            <label>Frequency</label>
+            <select name="frequency">
+              <option>One-time</option>
+              <option>Weekly</option>
+              <option>Monthly</option>
+              <option>Yearly</option>
+            </select>
+          </div>
+          <div>
+            <label>Fund</label>
+            <select name="fund">
+              <option>General Fund</option>
+              <option>Missions</option>
+              <option>Building</option>
+              <option>Benevolence</option>
+            </select>
+          </div>
+          <div>
+            <label>Email</label>
+            <input type="email" name="email" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-glow">Give Now</button>
+          <p class="muted" style="font-size:.8rem">🔒 Secure & encrypted. (Connect your payment processor here.)</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Other ways -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">More Ways</span><h2>Other Giving Methods</h2></div>
+        <div class="grid grid-3">
+          <div class="card reveal tilt"><h3>In Person</h3><p>Place your gift in the offering during any Sunday service.</p></div>
+          <div class="card reveal tilt"><h3>By Mail</h3><p>123 Faith Avenue<br/>Springfield, USA</p></div>
+          <div class="card reveal tilt"><h3>Bank Transfer</h3><p>Contact our office for account details: (555) 123-4567.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">✦</span><span class="logo-text">Gethsemane<strong>Church</strong></span></div>
+        <p class="muted">A modern community of faith, hope and love.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">F</a><a href="#" aria-label="Instagram">I</a>
+          <a href="#" aria-label="YouTube">Y</a><a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="giving.html">Giving</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>CCCGGP, G42R+3XH,e<br/>Ojo, Lagos 102101, Lagos, Nigeria<br/>(555) 123-4567</p>
+      </div>
+    </div>
+    <div class="container copyright"><p>© 2026 GGP. All rights reserved.</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
